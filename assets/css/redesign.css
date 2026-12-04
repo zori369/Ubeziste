@@ -284,6 +284,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 #about .team-person-bio{margin:0;min-width:0;border:0;border-left:2px solid #ce5c1e;padding:10px 0 10px clamp(16px,2vw,24px)}
 #about .team-person-bio h4{font-size:clamp(1.2rem,1.9vw,1.55rem);line-height:1.35;margin:0 0 10px;color:var(--brown)}
 #about .team-person-bio p{max-width:65ch;line-height:1.65;margin:0}
+#about .team-person-bio p+p{margin-top:10px}
 #about .team-person:nth-child(even){grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
 #about .team-person:nth-child(even) .team-person-bio{order:1;border-left:0;border-right:2px solid #ce5c1e;padding:10px clamp(16px,2vw,24px) 10px 0}
 #about .team-person:nth-child(even) .team-person-gallery{order:2;justify-self:start}
