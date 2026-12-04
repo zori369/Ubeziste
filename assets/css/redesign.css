@@ -248,11 +248,12 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 #project .project-mission .intro{max-width:86ch;margin-top:10px}
 #project .project-mission h3{font:400 clamp(1.55rem,2.5vw,2rem)/1.2 Georgia,serif;margin:0 0 12px}
 #about .about-memory{min-width:0}
-#about .about-memory .memorial-story-grid{grid-template-columns:minmax(0,1fr) minmax(0,240px);gap:clamp(16px,2.4vw,28px);padding:clamp(18px,2.5vw,28px);margin:0}
-#about .about-memory .memorial-photo{width:min(100%,240px);margin:0 auto}
+#about .about-memory .memorial-story-grid{grid-template-columns:minmax(0,1fr) minmax(0,38%);gap:clamp(20px,3vw,40px);padding:clamp(20px,2.5vw,32px);margin:0}
+#about .about-memory .memorial-photo{width:min(100%,440px);max-width:440px;margin:0 auto}
 #about .about-memory .memorial-story-copy h3{margin:0 0 12px}
 #about .about-memory .memorial-story-copy .eyebrow{margin-bottom:10px}
-#about .about-memory .memorial-story-copy>p:last-child{max-width:65ch}
+#about .about-memory .memorial-story-copy>p:not(.eyebrow){max-width:78ch;line-height:1.65}
+#about .about-memory .memorial-story-copy>p+p{margin-top:12px}
 @media(max-width:950px){
  #about .about-team{grid-template-columns:1fr;gap:16px}
  #about .about-team-photo{max-width:600px;width:min(100%,600px);margin:0 auto}
@@ -266,7 +267,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
  #about .team-archive-photo:after{right:-10px}
  #project .project-mission{padding:18px 16px}
  #about .about-memory .memorial-story-grid{grid-template-columns:1fr;padding:20px 18px;gap:12px}
- #about .about-memory .memorial-photo{width:min(78%,220px);margin:0 auto}
+ #about .about-memory .memorial-photo{width:min(90%,320px);margin:0 auto}
 }
 
 /* Editorial team profiles: alternating horizontal rows with a vertical separator. */
