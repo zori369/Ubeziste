@@ -334,3 +334,27 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 #project .project-documents a:last-child{border-bottom:0;padding-bottom:0}
 #project .project-documents a:hover{text-decoration:underline;text-underline-offset:3px}
 #project .project-documents svg{flex:none;color:var(--brown)}
+
+/* Rescue entry points and dedicated help page */
+#found.found-teaser,.rescue-page{padding:clamp(36px,4.5vw,64px) 0}
+#found.found-teaser .intro,.rescue-page .intro{max-width:90ch}
+.rescue-entry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.rescue-entry{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;text-decoration:none;padding:20px 24px;border:2px solid var(--brown);border-radius:8px;color:var(--brown);min-width:0}
+.rescue-entry strong{font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.3}
+.rescue-entry span{grid-row:2;grid-column:1;font-size:.95rem;line-height:1.5}
+.rescue-entry svg{grid-row:1 / 3;grid-column:2}
+.rescue-entry-primary{background:var(--brown);color:var(--cream)}
+.rescue-entry:hover,.rescue-entry:focus-visible{background:var(--accent);color:var(--brown)}
+.rescue-page-jumps{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 28px}
+.rescue-page-jumps a{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--brown);border-radius:6px;padding:10px 14px;text-decoration:none;font-weight:650}
+.rescue-page-jumps a:hover{background:#ce5c1e20}
+.rescue-page .rescue-shell{display:block;margin-top:16px;max-width:850px}
+.rescue-page .rescue-questionnaire h2,.rescue-page .rescue-direct h2{font-size:clamp(1.8rem,3vw,2.7rem);max-width:none}
+.rescue-page .rescue-direct{margin-top:42px}
+.rescue-page .rescue-direct .intro{font-size:1rem;margin-top:12px}
+.rescue-page .contact-card{scroll-margin-top:12px}
+.rescue-result-contact{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.rescue-result-contact a{display:inline-flex;align-items:center;gap:8px;background:var(--brown);color:var(--cream);padding:10px 14px;border-radius:5px;text-decoration:none;font-weight:650}
+.rescue-result-contact a:hover{background:var(--accent);color:var(--brown)}
+.rescue-source-note{font-size:.76rem;margin-top:20px}
+@media(max-width:700px){.rescue-entry-grid{grid-template-columns:1fr;gap:10px}.rescue-entry{padding:16px}.rescue-page-jumps{gap:8px}.rescue-page .rescue-direct{margin-top:32px}}
