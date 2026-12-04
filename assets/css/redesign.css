@@ -262,3 +262,27 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
  #about .about-memory .memorial-story-grid{grid-template-columns:1fr;padding:27px 23px 18px}
  #about .about-memory .memorial-photo{width:min(82%,330px);margin:0 auto -18px}
 }
+
+/* Editorial team portraits: original photography + photographed paper/tape frames. */
+#about .about-team-gallery{display:block}
+#about .about-team-gallery>h3{margin-bottom:20px}
+#about .team-people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,4.2vw,64px);align-items:start}
+#about .team-person{min-width:0}
+#about .team-person-gallery{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.72fr);align-items:center;gap:0;min-height:315px}
+#about .team-person-gallery figure{padding:0;margin:0;min-width:0}
+#about .team-person-gallery img{width:100%;height:auto;display:block;max-width:100%}
+#about .team-photo-featured{transform:rotate(-2deg);position:relative;z-index:2}
+#about .team-photo-minis{display:grid;gap:4px;align-items:center;min-width:0}
+#about .team-photo-minis figure:first-child{transform:translate(-3px,4px) rotate(3deg)}
+#about .team-photo-minis figure:last-child{transform:translate(-2px,-4px) rotate(-3deg)}
+#about .team-person-bio{margin:8px 0 0;padding:19px 0 0;border-top:2px solid #ce5c1e}
+#about .team-person-bio h4{font-size:clamp(1.13rem,1.75vw,1.3rem);margin:0 0 10px;color:var(--brown)}
+#about .team-person-bio p{max-width:60ch;line-height:1.75;margin:0}
+@media(max-width:940px){
+ #about .team-people{grid-template-columns:1fr;gap:38px;max-width:720px}
+ #about .team-person-gallery{max-width:600px;min-height:0}
+}
+@media(max-width:520px){
+ #about .team-person-gallery{grid-template-columns:minmax(0,1.15fr) minmax(0,.8fr)}
+ #about .team-person-bio{padding-top:15px}
+}
