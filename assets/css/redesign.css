@@ -227,7 +227,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 
 /* About section – team and memorial. Uses real archive imagery, no generated portraits. */
 #about{padding:clamp(32px,3.8vw,52px) 0}
-#about>.wrap{width:min(1080px,calc(100% - 64px))}
+#about>.wrap{width:min(1360px,calc(100% - 64px))}
 #about>.wrap>.eyebrow{margin-bottom:0}
 #about .about-content{display:grid;gap:clamp(24px,3vw,36px);margin-top:14px}
 #about .about-content h3{font:400 clamp(1.85rem,3vw,2.45rem)/1.2 Georgia,serif;letter-spacing:-.025em;margin:0 0 22px}
@@ -273,8 +273,8 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 #about .about-team-gallery{display:block}
 #about .about-team-gallery>h3{margin:0 0 16px}
 #about .team-people{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(22px,3vw,36px)}
-#about .team-person{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(16px,2.5vw,30px);align-items:center;min-width:0}
-#about .team-person-gallery{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.72fr);align-items:center;gap:0;min-width:0;min-height:0;width:100%;max-width:460px;padding:7px;justify-self:end}
+#about .team-person{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(16px,2.5vw,30px);align-items:center;min-width:0}
+#about .team-person-gallery{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.72fr);align-items:center;gap:0;min-width:0;min-height:0;width:100%;max-width:680px;padding:7px;justify-self:end}
 #about .team-person-gallery figure{padding:0;margin:0;min-width:0}
 #about .team-person-gallery img{width:100%;height:auto;display:block;max-width:100%}
 #about .team-photo-featured{transform:rotate(-2deg);position:relative;z-index:2}
@@ -285,7 +285,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 #about .team-person-bio h4{font-size:clamp(1.2rem,1.9vw,1.55rem);line-height:1.35;margin:0 0 10px;color:var(--brown)}
 #about .team-person-bio p{max-width:65ch;line-height:1.65;margin:0}
 #about .team-person-bio p+p{margin-top:10px}
-#about .team-person:nth-child(even){grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+#about .team-person:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
 #about .team-person:nth-child(even) .team-person-bio{order:1;border-left:0;border-right:2px solid #ce5c1e;padding:10px clamp(16px,2vw,24px) 10px 0}
 #about .team-person:nth-child(even) .team-person-gallery{order:2;justify-self:start}
 @media(max-width:760px){
@@ -293,7 +293,7 @@ html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
  #about .team-person,
  #about .team-person:nth-child(even){grid-template-columns:minmax(0,1fr);gap:16px}
  #about .team-people{gap:26px}
- #about .team-person-gallery{max-width:420px;justify-self:center}
+ #about .team-person-gallery{max-width:560px;justify-self:center}
  #about .team-person-bio{border:0;border-top:2px solid var(--accent);padding:12px 0 0;max-width:700px}
  #about .team-person:nth-child(even) .team-person-bio{order:0;border:0;border-top:2px solid var(--accent);padding:12px 0 0}
  #about .team-person:nth-child(even) .team-person-gallery{order:0;justify-self:center}
